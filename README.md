@@ -8,4 +8,4 @@ Cardápio estático (HTML, CSS e JavaScript puros) para GitHub Pages.
 - `app.js` - navegação, busca, sacola e envio do pedido
 - `logo-web.svg` - logo otimizado; `logo.png`, `icon.png` (favicon) e `miniatura.png` (compartilhamento) são os originais
 
-Publicado em: https://vitrine-show.github.io/menu-bot/
+Publicado em: https://vitrine-show.github.io/menudigital/
